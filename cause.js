@@ -1,7 +1,7 @@
- // Reasons database
- const reasons = [
+// Reasons database
+const reasons = [
     { 
-        text: "You’re such a kind and wonderful person, and I feel lucky to share such a good bond with you. 💖", 
+        text: "You're such a kind and wonderful person, and I feel lucky to share such a good bond with you. 💖", 
         emoji: "🌟",
         gif: "gif1.gif"
     },
@@ -133,16 +133,6 @@ function createFloatingElement() {
         onComplete: () => element.remove()
     });
 }
-
-// Custom cursor (same as before)
-const cursor = document.querySelector('.custom-cursor');
-document.addEventListener('mousemove', (e) => {
-    gsap.to(cursor, {
-        x: e.clientX - 15,
-        y: e.clientY - 15,
-        duration: 0.2
-    });
-});
 
 // Create initial floating elements
 setInterval(createFloatingElement, 2000);
